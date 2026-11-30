@@ -5,9 +5,10 @@
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
-[Uu]ser[Ss]ettings/
+[Uu]serSettings/
+.utmp/
 
-# Visual Studio / MonoDevelop
+# Visual Studio / MonoDevelop / Rider
 *.csproj
 *.unityproj
 *.sln
@@ -21,6 +22,13 @@
 *.pdb
 *.opendb
 *.VC.db
+.vs/
+.idea/
+
+# Android build artifacts (bisa di-regenerate, jangan di-commit)
+Android/
+*.aab
+*.keystore
 
 # OS generated
 .DS_Store
