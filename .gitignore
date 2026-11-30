@@ -37,4 +37,5 @@ Android/
 .Spotlight-V100
 .Trashes
 ehthumbs.db
-Thumbs.db
+Thumbs.db.utmp/
+*BackUpThisFolder_ButDontShipItWithYourGame/
